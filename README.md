@@ -21,7 +21,7 @@ Today, I am developing that curiosity into a research and engineering direction 
 
 ## Selected Research Experience
 
-### 1. Breast Ultrasound BI-RADS Assessment Using Deep Learning
+### 1. Development of a realtime ultrasound breast imaging reporting and data system (BI-RADS) scoring using a deep learning algorithm
 
 A collaborative research project investigating deep learning approaches to automated breast ultrasound lesion assessment across BI-RADS categories.
 
